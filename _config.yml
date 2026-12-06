@@ -245,7 +245,7 @@ display_categories: ["blockquotes"] # these categories will be displayed on the 
 
 scholar:
   last_name: [Chaturvedi]
-  first_name: [Rochana, R.]
+  first_name: [Rochana, R., Rochana*, R.*]
 
   style: apa
   locale: en
